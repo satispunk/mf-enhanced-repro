@@ -1,0 +1,13 @@
+{
+  "name": "lib-b",
+  "version": "1.0.0",
+  "main": "./index.js",
+  "module": "./index.js",
+  "sideEffects": ["**/*.css"],
+  "dependencies": {
+    "lib-a": "1.0.0",
+    "lib-c": "1.0.0",
+    "lib-d": "1.0.0",
+    "lib-e": "1.0.0"
+  }
+}

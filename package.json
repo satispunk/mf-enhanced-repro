@@ -1,0 +1,15 @@
+{
+  "name": "webpack-mf-concat-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal repro: webpack 5.105.4 ModuleConcatenationPlugin crash with Module Federation shared re-exports",
+  "scripts": {
+    "build": "webpack --mode=production --config webpack.config.js",
+    "build:ok": "webpack --mode=production --config webpack.config.fix.js"
+  },
+  "devDependencies": {
+    "@module-federation/enhanced": "2.2.2",
+    "webpack": "5.105.4",
+    "webpack-cli": "7.0.2"
+  }
+}
